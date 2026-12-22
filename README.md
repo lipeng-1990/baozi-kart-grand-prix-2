@@ -42,3 +42,9 @@ race → results screen with finishing times.
 ## License
 
 MIT — see `LICENSE`.
+
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/lipeng-1990/baozi-kart-grand-prix-2/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/lipeng-1990/baozi-kart-grand-prix-2/reward.svg)
+
+Entry for [Make the best kart racer game](https://make.fun/bounty/best-kart-racer-game-20261222-1600) on make.fun.
